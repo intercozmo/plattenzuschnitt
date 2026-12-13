@@ -59,10 +59,6 @@ interface AppState {
   projectName: string;
   setProjectName: (name: string) => void;
   loadProjectData: (name: string, data: PersistedState) => void;
-
-  // Phase flag: use InlineTable as the primary rendering for PiecesTable behind a feature flag
-  useInlineTableForPieces: boolean;
-  setUseInlineTableForPieces: (enabled: boolean) => void;
 }
 
 const persisted = loadState()
@@ -191,10 +187,6 @@ export const useStore = create<AppState>()(
       linearParts: data.linearParts ?? [],
       linearTrim: data.linearTrim ?? 0,
     }),
-
-    // Feature flag default: true (phase 1 uses InlineTable). Can be toggled to test migration path.
-    useInlineTableForPieces: true,
-    setUseInlineTableForPieces: (enabled: boolean) => set({ useInlineTableForPieces: enabled }),
   }))
 )
 
