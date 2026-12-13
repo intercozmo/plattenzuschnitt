@@ -1,6 +1,6 @@
 # Plattenzuschnitt
 
-Plattenzuschnitt berechnet Zuschnittpläne für Holzplatten und Kanthölzer direkt im Browser. Die App läuft komplett clientseitig ohne Server, lässt sich als PWA installieren und funktioniert danach auch offline.
+Plattenzuschnitt berechnet Zuschnittpläne für Holzplatten und Stangenware direkt im Browser. Die App läuft komplett clientseitig ohne Server, lässt sich als PWA installieren und funktioniert danach auch offline.
 
 **Live:** https://intercozmo.github.io/plattenzuschnitt/
 
@@ -10,17 +10,17 @@ Plattenzuschnitt berechnet Zuschnittpläne für Holzplatten und Kanthölzer dire
 
 - Lagerplatten und benötigte Teile eingeben, jeweils mit Pos., Bezeichnung, Material, Anzahl, Breite, Dicke und Länge.
 - Berechnung eines Guillotine-Schnittplans (nur durchgehende Schnitte, wie an der Formatkreissäge).
-- Optionen: Schnittbreite (Sägeblatt), Anschnitt an den Plattenkanten, Maserrichtung (längs/quer) und Priorität (*Wenig Verschnitt*, *Wenig Schnitte*, *Ausgewogen*).
+- Optionen: Schnittbreite (Sägeblatt), Anschnitt an den Plattenkanten, Maserung (längs/quer) und Priorität (*Wenig Verschnitt*, *Wenig Schnitte*, *Ausgewogen*).
 - Teile passen nur auf Platten mit gleicher Dicke und passendem Material.
 - Schnittdiagramm je Platte mit Hervorhebung zwischen Diagramm und Schnittliste sowie eine Schnittfolge in Schritten, inklusive Reststücke.
 - Kosten: Preis je Platte, Materialkosten des Plans und Preisanteil jedes Teils und Reststücks.
 - Fehlt Material, zeigt die App, wie viele Platten welcher Art zusätzlich nötig sind und was sie kosten.
 
-### Stäbe und Leisten (1D)
+### Stangen (1D)
 
-- Lagerstäbe und Teile mit Querschnitt (Breite × Dicke), Material und Länge.
-- Verteilung der Teile nach Best-Fit-Decreasing, mit Schnittbreite und Anschnitt am Stabanfang.
-- Darstellung je Stab, Kosten und Fehlmengen wie im 2D-Modus.
+- Stangenbestand und Teile mit Querschnitt (Breite × Dicke), Material und Länge.
+- Verteilung der Teile nach Best-Fit-Decreasing, mit Schnittbreite und Anschnitt am Stangenanfang.
+- Darstellung je Stange, Kosten und Fehlmengen wie im 2D-Modus.
 
 ### Allgemein
 
