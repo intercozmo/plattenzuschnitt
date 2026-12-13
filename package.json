@@ -20,6 +20,9 @@
     "vite-plugin-pwa": {
       "vite": "^8.0.0"
     },
+    "workbox-build": {
+      "glob": "^14.0.9"
+    },
     "serialize-javascript": "^7.0.5"
   },
   "devDependencies": {
